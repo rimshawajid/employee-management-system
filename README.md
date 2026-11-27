@@ -25,4 +25,4 @@ API base: `http://localhost:8080/api/employees`
 
 Example JSON: `{"name":"Asha Rao","email":"asha@example.com","department":"IT","salary":50000}`
 
-Do not commit passwords. Test the endpoints locally and add your own screenshots/Postman collection before presenting this as completed work.
+
